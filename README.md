@@ -13,7 +13,6 @@ I love solving problems, building innovative solutions, and learning something n
 ## 🛠️ Skills & Tools
 - **Languages:** C, C#, C++, Python
 - **IDEs:** Visual Studio Community, VSCode
-- **Version Control:** Git
 
 ---
 
